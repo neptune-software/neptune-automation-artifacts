@@ -168,13 +168,6 @@
 		}
 	],
 	"theme_generator": [],
-	"pdf": [
-		{
-			"id": "3a6fc20d-54c2-f111-a6a9-002248a01071",
-			"application": "neptune_automation_ai_tool_pdf_02_1005",
-			"description": ""
-		}
-	],
 	"rulesengine": [
 		{
 			"id": "af4d3822-0e8d-4845-86ac-e6f6d8e9d812",
